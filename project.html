@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project | Lakshana</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="case">
+  <div class="bar"><a class="pill" href="index.html#projects">← All projects</a><button id="theme" aria-label="Switch light or dark mode">◐</button></div>
+  <h1 id="title"></h1>
+  <p id="overview"></p>
+  <h3>The problem</h3><p id="problem"></p>
+  <h3>My design process</h3><p id="process"></p>
+  <h3>Figma screens</h3><div id="screens" class="screens"></div>
+  <h3>Final result</h3><p id="result"></p>
+</main>
+<script>
+// Write your own text here. Screens are images such as agri-1.png, healup-1.png, aurora-1.png
+const projects = {
+  agri: { title: 'AgriGuardian AI', overview: 'An AI-powered smart farming system that monitors agricultural conditions and provides intelligent recommendations for irrigation, crop management and soil health.' },
+  healup: { title: 'HealUp', overview: 'A healthcare appointment booking platform that connects doctors and patients through online consultations, appointment scheduling, payments and medical record management.' },
+  aurora: { title: 'Aurora Explorer: Space Education App', overview: 'An interactive, kid-friendly space exploration platform that makes learning about the solar system, auroras and space weather fun through educational games, quizzes and storytelling.' }
+};
+const key = new URLSearchParams(location.search).get('p');
+const id = Object.hasOwn(projects, key) ? key : 'agri';
+const p = projects[id];
+const show = (el, text) => document.getElementById(el).textContent = text;
+document.title = p.title + ' | Lakshana';
+show('title', p.title);
+show('overview', p.overview);
+// a section stays hidden until you add its text above
+for (const name of ['problem', 'process', 'result']) {
+  const el = document.getElementById(name);
+  if (p[name]) el.textContent = p[name];
+  else { el.previousElementSibling.hidden = true; el.hidden = true; }
+}
+for (let i = 1; i <= 3; i++) {
+  const img = new Image();
+  img.alt = p.title + ' screen ' + i;
+  img.onerror = () => img.remove();
+  img.src = `${id}-${i}.png`;
+  document.getElementById('screens').append(img);
+}
+</script>
+<script src="theme.js"></script>
+</body>
+</html>

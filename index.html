@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lakshana | ECE Student and UI/UX Designer</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <b>Lakshu</b>
+  <button id="menu" aria-label="Menu" aria-expanded="false">☰</button>
+  <nav>
+    <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#projects">Projects</a><a href="#services">Service</a><a href="#contact">Contact</a>
+  </nav>
+  <button id="theme" aria-label="Switch light or dark mode">◐</button>
+  <a class="pill resume" href="resume.pdf" download>⤓ Download Resume</a>
+</header>
+
+<section id="home" class="hero">
+  <div class="intro">
+    <p>Hey, I am <em>Lakshana</em></p>
+    <h1 aria-label="ECE Student and UI/UX Designer"><span id="role" aria-hidden="true">ECE Student</span></h1>
+    <a class="hire" href="#contact">HIRE ME</a>
+    <blockquote>I’m passionate about web development and UI/UX design.</blockquote>
+  </div>
+  <div class="stage">
+    <img class="me" src="photo.png" alt="Lakshana">
+    <div class="orbit">
+    <div class="ring"></div><div class="ring inner"></div>
+    <img class="icon i1" src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/html5/html5-original.svg" alt="HTML">
+    <img class="icon i2" src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/css3/css3-original.svg" alt="CSS">
+    <img class="icon i3" src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/python/python-original.svg" alt="Python">
+    <img class="icon i4" src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/figma/figma-original.svg" alt="Figma">
+    </div>
+  </div>
+  <img class="bolt left" src="bolt.png" alt="">
+</section>
+
+<section id="about" class="about">
+  <div class="avatar"><div><img src="photo2.png" alt="Lakshana"></div></div>
+  <div>
+    <small>ABOUT ME</small>
+    <h3>I’m an ECE student and UI/UX designer</h3>
+    <p>I’m an ECE student and aspiring UI/UX designer passionate about turning ideas into intuitive and meaningful digital experiences. I enjoy creating clean, user-friendly interfaces that combine creativity, usability, and modern design principles. My goal is to design digital solutions that are both visually engaging and valuable to users.</p>
+    <a class="pill" href="resume.pdf" download>⤓ Download Resume</a>
+  </div>
+  <img class="bolt right" src="bolt.png" alt="">
+</section>
+
+<section id="skills" class="center">
+  <h2>Skills and education</h2>
+  <div class="grid two">
+    <article><h4>Design tools</h4><ul><li>Figma</li><li>UI/UX design</li><li>Prototyping</li><li>Wix Studio</li></ul></article>
+    <article><h4>Coding</h4><ul><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Python</li></ul></article>
+  </div>
+  <div id="education">
+  <h2 class="sub">Education and certificates</h2>
+  <ol class="timeline">
+    <li><small>2025 to 2029</small><h4>B.E. Electronics and Communication Engineering</h4><p>SNS College of Technology</p></li>
+    <li><small>16 June 2026 to 30 June 2026</small><h4>Intern at Salzer</h4><p>15-day internship</p></li>
+    <li><h4>Hackathons</h4><p>Participated in hackathons and earned certificates</p></li>
+  </ol>
+  </div>
+</section>
+
+<section id="services" class="center">
+  <small>SERVICE</small><h2>My Specialties</h2>
+  <div class="grid two">
+    <article><i>◈</i><h4>UI/UX Design</h4><p>Intuitive, user-friendly designs that make every interaction simple.</p></article>
+    <article><i>◍</i><h4>Wix Studio</h4><p>Responsive, good-looking websites built with Wix Studio.</p></article>
+    <article><i>❖</i><h4>Figma Prototyping</h4><p>Interactive prototypes that bring ideas to life before development.</p></article>
+    <article><i>▣</i><h4>Web Development</h4><p>Websites built with HTML, CSS and JavaScript.</p></article>
+  </div>
+  <img class="bolt left" src="bolt.png" alt="">
+</section>
+
+<section id="projects" class="center">
+  <small>PORTFOLIO</small><h2>Project that reflect my<br>expertise and vision</h2>
+  <div class="grid three">
+    <a class="project" href="project.html?p=agri"><div><img src="project1.png" alt="AgriGuardian AI screenshot" onerror="this.remove()"><span>Smart recommendations for irrigation, crops and soil health.<b>View project</b></span></div><small>AI, SMART FARMING</small><h4>AgriGuardian AI</h4></a>
+    <a class="project" href="project.html?p=healup"><div><img src="project2.png" alt="HealUp screenshot" onerror="this.remove()"><span>Book doctors, consult online and manage medical records.<b>View project</b></span></div><small>HEALTHCARE PLATFORM</small><h4>DoctoLib</h4></a>
+    <a class="project" href="project.html?p=aurora"><div><img src="project3.png" alt="Aurora Explorer screenshot" onerror="this.remove()"><span>Space learning for kids through games, quizzes and stories.<b>View project</b></span></div><small>EDUCATIONAL APP</small><h4>Aurora Explorer</h4></a>
+  </div>
+</section>
+
+<section class="center cta">
+  <span class="pill">Available for Opportunities</span>
+  <h2>Let’s Build Something Amazing</h2>
+  <p>Open to collaborations, freelance work, and<br>exciting new projects.</p>
+  <a class="white" href="#contact">Get in touch</a>
+</section>
+
+<section id="contact" class="center">
+  <small>CONTACT ME</small>
+  <form id="form" action="https://formspree.io/f/mkjbbgnb" method="POST">
+    <input name="name" placeholder="Your name" aria-label="Your name" required>
+    <input name="email" type="email" placeholder="Your email" aria-label="Your email" required>
+    <textarea name="message" rows="5" placeholder="Your message" aria-label="Your message" required></textarea>
+    <button>Send message</button>
+    <p id="status" role="status"></p>
+  </form>
+  <div class="grid three contact">
+    <a href="mailto:lakshanaa011@gmail.com">✉ Email<span>lakshanaa011@gmail.com</span></a>
+    <a href="https://linkedin.com/in/lakshana-senthil" target="_blank" rel="noopener">in LinkedIn<span>linkedin.com/in/lakshana-senthil</span></a>
+    <a href="https://github.com/lakshana011" target="_blank" rel="noopener">⌘ GitHub<span>lakshana011</span></a>
+  </div>
+</section>
+
+<footer><span>Lakshu</span><span>© 2026 Lakshana. All Rights Reserved.</span></footer>
+<script src="theme.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
